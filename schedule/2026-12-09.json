@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-09",
+ "name": "Istanbul Heritage",
+ "posts": [
+  {
+   "kind": "story",
+   "dueAt": "2026-12-09T10:00:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/story.mp4"
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Istanbul · 4 days · 4★ · ₹40,307 · any date",
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false,
+      "link": "https://farevibe.com/en/packages/istanbul-heritage-4d/"
+     }
+    }
+   },
+   "facebook": {
+    "text": "Istanbul · 4 days · 4★ · ₹40,307 · any date",
+    "metadata": {
+     "facebook": {
+      "type": "story"
+     }
+    }
+   }
+  },
+  {
+   "kind": "info",
+   "dueAt": "2026-12-09T13:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/info/01.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/info/02.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/info/03.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/info/04.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/info/05.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage slide 5"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Istanbul, 4 days for ₹40,307 🇹🇷 Swipe 👉\n\n🕌 Guided old city: Hagia Sophia, Blue Mosque, Hippodrome\n🏰 Topkapı Palace & the Grand Bazaar\n⛴️ Ferry to Büyükada, Princes' Islands\n🏨 3 nights 4★ near Taksim\n🚘 Private airport transfers\n\nPer person, twin share, GST incl., +5% TCS. Departs every day.\nDM \"ISTANBUL\" to book 🧡\n\n#Istanbul #Turkey #HagiaSophia #BlueMosque #GrandBazaar #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Istanbul, 4 days for ₹40,307 🇹🇷\n\n🕌 Guided old city: Hagia Sophia, Blue Mosque, Hippodrome\n🏰 Topkapı Palace & the Grand Bazaar\n⛴️ Ferry to Büyükada, Princes' Islands\n🏨 3 nights 4★ near Taksim\n🚘 Private airport transfers\n\nPer person, twin share, GST incl., +5% TCS. Departs every day.\nMessage us \"ISTANBUL\" or visit farevibe.com/en/packages/istanbul-heritage-4d/\n\n#Istanbul #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "guide",
+   "dueAt": "2026-12-09T16:30:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/guide/01.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage guide slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/guide/02.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage guide slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/guide/03.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage guide slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/guide/04.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage guide slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/guide/05.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage guide slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/guide/06.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage guide slide 6"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/guide/07.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage guide slide 7"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/guide/08.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage guide slide 8"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/guide/09.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage guide slide 9"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Istanbul in December? Save these 7 tips 📌\n\n🛂 Türkiye visa basics\n🧥 December weather\n🕌 Mosque dress code\n🛍️ How to haggle\n⛴️ Istanbulkart & ferries\n🥯 What to eat\n\nDM \"ISTANBUL\" to plan yours.\n\n#IstanbulTips #TurkeyTravel #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Istanbul in December? Save these 7 tips 📌\n\n🛂 Türkiye visa basics\n🧥 December weather\n🕌 Mosque dress code\n🛍️ How to haggle\n⛴️ Istanbulkart & ferries\n🥯 What to eat\n\nMessage us \"ISTANBUL\" to plan yours.\n\n#Istanbul #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "reel",
+   "dueAt": "2026-12-09T19:30:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/reel.mp4",
+      "metadata": {
+       "thumbnailOffset": 4000
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "One city, two continents, 1,500 years of history 🕌🌉\n\nIstanbul Heritage Tour 3N/4D: ₹40,307 per person (twin share, GST incl., +5% TCS) with a 4★ hotel, guided old city, Büyükada ferry and private transfers. Departs every day.\n\nDM \"ISTANBUL\" to book, or tap the link in bio.\nGo with a good feeling. 🧡\n\n#Istanbul #Turkey #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "One city, two continents, 1,500 years of history 🕌🌉\n\nIstanbul Heritage Tour 3N/4D: ₹40,307 per person (twin share, GST incl., +5% TCS) with a 4★ hotel, guided old city, Büyükada ferry and private transfers. Departs every day.\n\nMessage us \"ISTANBUL\" to book: farevibe.com/en/packages/istanbul-heritage-4d/\nGo with a good feeling. 🧡\n\n#Istanbul #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "kind": "faq",
+   "dueAt": "2026-12-09T21:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/faq/01.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage FAQ slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/faq/02.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage FAQ slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/faq/03.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage FAQ slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/faq/04.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage FAQ slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/faq/05.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage FAQ slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-09/faq/06.jpg",
+      "metadata": {
+       "altText": "Istanbul Heritage FAQ slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Istanbul: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below.\n\n#Istanbul #TravelFAQ #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Istanbul: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below.\n\n#Istanbul #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  }
+ ]
+}
