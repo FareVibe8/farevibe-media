@@ -1,0 +1,327 @@
+{
+ "date": "2026-12-05",
+ "name": "Colombo & Kandy",
+ "posts": [
+  {
+   "kind": "story",
+   "dueAt": "2026-12-05T10:00:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/story.mp4"
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Sri Lanka · 4 days · 5★ Marriott · ₹73,200",
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false,
+      "link": "https://farevibe.com/en/packages/colombo-kandy-escape/"
+     }
+    }
+   },
+   "facebook": {
+    "text": "Sri Lanka · 4 days · 5★ Marriott · ₹73,200",
+    "metadata": {
+     "facebook": {
+      "type": "story"
+     }
+    }
+   }
+  },
+  {
+   "kind": "info",
+   "dueAt": "2026-12-05T13:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/info/01.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/info/02.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/info/03.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/info/04.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/info/05.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/info/06.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy slide 6"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/info/07.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy slide 7"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "4 days in Sri Lanka, 5-star all the way 🐘🇱🇰 Swipe for the plan 👉\n\n🏨 3 nights at Courtyard by Marriott Colombo\n🚗 Private car for every transfer and tour\n🛕 Kandy & the Temple of the Tooth\n🐘 Pinnawala elephant feeding & river bathing\n🙏 Munneswaram Temple, Chilaw\n\n₹73,200 per person (twin share, min. 2, GST incl., +5% TCS). Flights not included.\nDM \"LANKA\" to book 🧡\n\n#SriLanka #Kandy #Colombo #Pinnawala #SriLankaTravel #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "4 days in Sri Lanka, 5-star all the way 🐘🇱🇰\n\n🏨 3 nights at Courtyard by Marriott Colombo\n🚗 Private car for every transfer and tour\n🛕 Kandy & the Temple of the Tooth\n🐘 Pinnawala elephant feeding & river bathing\n🙏 Munneswaram Temple, Chilaw\n\n₹73,200 per person (twin share, min. 2, GST incl., +5% TCS). Flights not included.\nMessage us \"LANKA\" or visit farevibe.com/en/packages/colombo-kandy-escape/\n\n#SriLanka #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "guide",
+   "dueAt": "2026-12-05T16:30:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/guide/01.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy guide slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/guide/02.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy guide slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/guide/03.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy guide slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/guide/04.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy guide slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/guide/05.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy guide slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/guide/06.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy guide slide 6"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/guide/07.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy guide slide 7"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/guide/08.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy guide slide 8"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/guide/09.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy guide slide 9"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/guide/10.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy guide slide 10"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Sri Lanka in December? Save these 8 tips 📌\n\n🛂 ETA before you fly\n☀️ December weather\n🛕 Temple dress code\n💵 Money & SIM\n🐘 Elephant etiquette\n🍛 What to eat\n\nPlanning Sri Lanka? DM \"LANKA\".\n\n#SriLankaTips #TravelTips #SriLankaForIndians #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Sri Lanka in December? Save these 8 tips 📌\n\n🛂 ETA before you fly\n☀️ December weather\n🛕 Temple dress code\n💵 Money & SIM\n🐘 Elephant etiquette\n🍛 What to eat\n\nMessage us \"LANKA\" to plan your trip.\n\n#SriLankaTips #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "reel",
+   "dueAt": "2026-12-05T19:30:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/reel.mp4",
+      "metadata": {
+       "thumbnailOffset": 4000
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Elephants walking to the river for their morning bath 🐘 Just a normal day in Sri Lanka.\n\nColombo & Kandy Escape 3N/4D: ₹73,200 per person with 3 nights at the 5★ Courtyard by Marriott, a private car, and Kandy, Pinnawala & Chilaw tours (twin share, min. 2, +5% TCS).\n\nDM \"LANKA\" to book, or tap the link in bio.\nGo with a good feeling. 🧡\n\n#SriLanka #Pinnawala #Kandy #Colombo #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Elephants walking to the river for their morning bath 🐘 Just a normal day in Sri Lanka.\n\nColombo & Kandy Escape 3N/4D: ₹73,200 per person with 3 nights at the 5★ Courtyard by Marriott, a private car, and Kandy, Pinnawala & Chilaw tours (twin share, min. 2, +5% TCS).\n\nMessage us \"LANKA\" to book: farevibe.com/en/packages/colombo-kandy-escape/\nGo with a good feeling. 🧡\n\n#SriLanka #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "kind": "faq",
+   "dueAt": "2026-12-05T21:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/faq/01.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy FAQ slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/faq/02.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy FAQ slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/faq/03.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy FAQ slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/faq/04.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy FAQ slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/faq/05.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy FAQ slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/faq/06.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy FAQ slide 6"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-05/faq/07.jpg",
+      "metadata": {
+       "altText": "Colombo & Kandy FAQ slide 7"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Sri Lanka trip: your questions, answered 👇\n\nHotel ✔ Flights ✔ Visa/ETA ✔ Price ✔ Add beaches ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\n#SriLanka #TravelFAQ #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Sri Lanka trip: your questions, answered 👇\n\nHotel ✔ Flights ✔ Visa/ETA ✔ Price ✔ Add beaches ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\n#SriLanka #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  }
+ ]
+}
