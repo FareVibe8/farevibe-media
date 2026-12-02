@@ -1,0 +1,295 @@
+{
+ "date": "2027-01-21",
+ "name": "Vietnam Discovery",
+ "posts": [
+  {
+   "kind": "story",
+   "dueAt": "2027-01-21T10:00:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/story.mp4"
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Vietnam · 6 nights · ₹79,000",
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false,
+      "link": "https://farevibe.com/en/packages/vietnam-discovery/"
+     }
+    }
+   },
+   "facebook": {
+    "text": "Vietnam · 6 nights · ₹79,000",
+    "metadata": {
+     "facebook": {
+      "type": "story"
+     }
+    }
+   }
+  },
+  {
+   "kind": "info",
+   "dueAt": "2027-01-21T13:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/info/01.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/info/02.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/info/03.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/info/04.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/info/05.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/info/06.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Hanoi, Da Nang & Saigon in one week 🇻🇳 Swipe 👉\n\n🏮 Hanoi Old Quarter\n🐉 Han River cruise, Da Nang\n🏙️ Ho Chi Minh City tour\n🏨 2 nights each, 4★ hotels\n\n₹79,000 per person (twin share, GST incl., flights quoted separately, +5% TCS). Any dates on request.\n\nDM \"HANOI\" to book 🧡\n\n#Vietnam #Hanoi #DaNang #Saigon #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Hanoi, Da Nang & Saigon in one week 🇻🇳 Swipe 👉\n\n🏮 Hanoi Old Quarter\n🐉 Han River cruise, Da Nang\n🏙️ Ho Chi Minh City tour\n🏨 2 nights each, 4★ hotels\n\n₹79,000 per person (twin share, GST incl., flights quoted separately, +5% TCS). Any dates on request.\n\nMessage us \"HANOI\" or visit farevibe.com/en/packages/vietnam-discovery/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "guide",
+   "dueAt": "2027-01-21T16:30:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/guide/01.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery guide slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/guide/02.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery guide slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/guide/03.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery guide slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/guide/04.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery guide slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/guide/05.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery guide slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/guide/06.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery guide slide 6"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/guide/07.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery guide slide 7"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/guide/08.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery guide slide 8"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Going to Vietnam? Save these 6 tips 📌\n\n✅ e-Visa first\n✅ Hanoi is cool\n✅ Respect the rules\n✅ Dong + Grab\n✅ Ask for chay\n✅ Walk steady\n\nPlanning yours? DM \"HANOI\".\n\n#Vietnam #Hanoi #DaNang #Saigon #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Going to Vietnam? Save these 6 tips 📌\n\n✅ e-Visa first\n✅ Hanoi is cool\n✅ Respect the rules\n✅ Dong + Grab\n✅ Ask for chay\n✅ Walk steady\n\nMessage us \"HANOI\" or visit farevibe.com/en/packages/vietnam-discovery/\n\n#TravelTips #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "reel",
+   "dueAt": "2027-01-21T19:30:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/reel.mp4",
+      "metadata": {
+       "thumbnailOffset": 4000
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "A train through a street, a river of lights and a city that never sleeps 🇻🇳\n\nVietnam Discovery 6N/7D: ₹79,000 per person (twin share, GST incl., flights quoted separately, +5% TCS). Any dates on request.\n\nDM \"HANOI\" to book, or tap the link in bio.\nGo with a good feeling. 🧡\n\n#Vietnam #Hanoi #DaNang #Saigon #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "A train through a street, a river of lights and a city that never sleeps 🇻🇳\n\nVietnam Discovery 6N/7D: ₹79,000 per person (twin share, GST incl., flights quoted separately, +5% TCS). Any dates on request.\n\nMessage us \"HANOI\" or visit farevibe.com/en/packages/vietnam-discovery/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "kind": "faq",
+   "dueAt": "2027-01-21T21:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/faq/01.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery FAQ slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/faq/02.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery FAQ slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/faq/03.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery FAQ slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/faq/04.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery FAQ slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/faq/05.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery FAQ slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-21/faq/06.jpg",
+      "metadata": {
+       "altText": "Vietnam Discovery FAQ slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Vietnam Discovery: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\n\n\n#Vietnam #Hanoi #DaNang #Saigon #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Vietnam Discovery: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\nMessage us \"HANOI\" or visit farevibe.com/en/packages/vietnam-discovery/\n\n#TravelFAQ #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  }
+ ]
+}
