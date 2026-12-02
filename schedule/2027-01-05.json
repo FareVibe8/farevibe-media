@@ -1,0 +1,295 @@
+{
+ "date": "2027-01-05",
+ "name": "Goa Beach Escape",
+ "posts": [
+  {
+   "kind": "story",
+   "dueAt": "2027-01-05T10:00:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/story.mp4"
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Goa · Taj · 4 nights · ₹62,800",
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false,
+      "link": "https://farevibe.com/en/packages/goa-beach-escape/"
+     }
+    }
+   },
+   "facebook": {
+    "text": "Goa · Taj · 4 nights · ₹62,800",
+    "metadata": {
+     "facebook": {
+      "type": "story"
+     }
+    }
+   }
+  },
+  {
+   "kind": "info",
+   "dueAt": "2027-01-05T13:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/info/01.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/info/02.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/info/03.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/info/04.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/info/05.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/info/06.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "4 slow nights at a Taj resort in Goa 🌅 Swipe 👉\n\n🏨 4 nights at Taj Holiday Village\n🌴 Candolim, North Goa\n🚗 Private AC airport transfers\n💆 15% off spa and dining\n\n₹62,800 per person (twin share, 5★, GST incl., flights quoted separately). Any dates on request.\n\nDM \"GOA\" to book 🧡\n\n#Goa #GoaDiaries #TajHolidayVillage #Candolim #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "4 slow nights at a Taj resort in Goa 🌅 Swipe 👉\n\n🏨 4 nights at Taj Holiday Village\n🌴 Candolim, North Goa\n🚗 Private AC airport transfers\n💆 15% off spa and dining\n\n₹62,800 per person (twin share, 5★, GST incl., flights quoted separately). Any dates on request.\n\nMessage us \"GOA\" or visit farevibe.com/en/packages/goa-beach-escape/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "guide",
+   "dueAt": "2027-01-05T16:30:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/guide/01.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape guide slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/guide/02.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape guide slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/guide/03.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape guide slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/guide/04.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape guide slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/guide/05.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape guide slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/guide/06.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape guide slide 6"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/guide/07.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape guide slide 7"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/guide/08.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape guide slide 8"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Going to Goa this January? Save these 6 tips 📌\n\n✅ Peak season\n✅ Book cabs ahead\n✅ Pick your vibe\n✅ It's strong\n✅ Try local\n✅ Make it bigger\n\nPlanning yours? DM \"GOA\".\n\n#Goa #GoaDiaries #TajHolidayVillage #Candolim #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Going to Goa this January? Save these 6 tips 📌\n\n✅ Peak season\n✅ Book cabs ahead\n✅ Pick your vibe\n✅ It's strong\n✅ Try local\n✅ Make it bigger\n\nMessage us \"GOA\" or visit farevibe.com/en/packages/goa-beach-escape/\n\n#TravelTips #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "reel",
+   "dueAt": "2027-01-05T19:30:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/reel.mp4",
+      "metadata": {
+       "thumbnailOffset": 4000
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "No itinerary, no alarm, just 4 nights at a Taj resort by the sea 🌅\n\nGoa Beach Escape 4N/5D: ₹62,800 per person (twin share, 5★, GST incl., flights quoted separately). Any dates on request.\n\nDM \"GOA\" to book, or tap the link in bio.\nGo with a good feeling. 🧡\n\n#Goa #GoaDiaries #TajHolidayVillage #Candolim #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "No itinerary, no alarm, just 4 nights at a Taj resort by the sea 🌅\n\nGoa Beach Escape 4N/5D: ₹62,800 per person (twin share, 5★, GST incl., flights quoted separately). Any dates on request.\n\nMessage us \"GOA\" or visit farevibe.com/en/packages/goa-beach-escape/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "kind": "faq",
+   "dueAt": "2027-01-05T21:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/faq/01.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape FAQ slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/faq/02.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape FAQ slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/faq/03.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape FAQ slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/faq/04.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape FAQ slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/faq/05.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape FAQ slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-05/faq/06.jpg",
+      "metadata": {
+       "altText": "Goa Beach Escape FAQ slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Goa Beach Escape: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\n\n\n#Goa #GoaDiaries #TajHolidayVillage #Candolim #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Goa Beach Escape: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\nMessage us \"GOA\" or visit farevibe.com/en/packages/goa-beach-escape/\n\n#TravelFAQ #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  }
+ ]
+}
