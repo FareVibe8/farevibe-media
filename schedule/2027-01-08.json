@@ -1,0 +1,295 @@
+{
+ "date": "2027-01-08",
+ "name": "Singapore & Genting Dream Cruise",
+ "posts": [
+  {
+   "kind": "story",
+   "dueAt": "2027-01-08T10:00:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/story.mp4"
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Singapore + cruise · from 23 Jan · ₹1,09,760",
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false,
+      "link": "https://farevibe.com/en/packages/singapore-genting-cruise-5n/"
+     }
+    }
+   },
+   "facebook": {
+    "text": "Singapore + cruise · from 23 Jan · ₹1,09,760",
+    "metadata": {
+     "facebook": {
+      "type": "story"
+     }
+    }
+   }
+  },
+  {
+   "kind": "info",
+   "dueAt": "2027-01-08T13:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/info/01.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/info/02.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/info/03.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/info/04.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/info/05.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/info/06.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Singapore + 2 nights at sea, from Delhi 🚢 Swipe 👉\n\n✈️ Return travel from Delhi\n🌿 Gardens by the Bay tickets\n🚢 2 nights on Genting Dream\n🚡 Sentosa Cable Car + Wings of Time\n\n₹1,09,760 per person (twin share, GST & return travel from Delhi incl., +5% TCS). Saturdays from 23 Jan.\n\nDM \"CRUISE\" to book 🧡\n\n#Singapore #GentingDream #CruiseHoliday #FamilyTravel #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Singapore + 2 nights at sea, from Delhi 🚢 Swipe 👉\n\n✈️ Return travel from Delhi\n🌿 Gardens by the Bay tickets\n🚢 2 nights on Genting Dream\n🚡 Sentosa Cable Car + Wings of Time\n\n₹1,09,760 per person (twin share, GST & return travel from Delhi incl., +5% TCS). Saturdays from 23 Jan.\n\nMessage us \"CRUISE\" or visit farevibe.com/en/packages/singapore-genting-cruise-5n/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "guide",
+   "dueAt": "2027-01-08T16:30:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/guide/01.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise guide slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/guide/02.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise guide slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/guide/03.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise guide slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/guide/04.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise guide slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/guide/05.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise guide slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/guide/06.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise guide slide 6"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/guide/07.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise guide slide 7"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/guide/08.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise guide slide 8"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Going on a Singapore cruise? Save these 6 tips 📌\n\n✅ Singapore visa first\n✅ Docs in hand\n✅ Budget the extras\n✅ Mid-ship is calmer\n✅ Hot + showers\n✅ Tap and go\n\nPlanning yours? DM \"CRUISE\".\n\n#Singapore #GentingDream #CruiseHoliday #FamilyTravel #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Going on a Singapore cruise? Save these 6 tips 📌\n\n✅ Singapore visa first\n✅ Docs in hand\n✅ Budget the extras\n✅ Mid-ship is calmer\n✅ Hot + showers\n✅ Tap and go\n\nMessage us \"CRUISE\" or visit farevibe.com/en/packages/singapore-genting-cruise-5n/\n\n#TravelTips #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "reel",
+   "dueAt": "2027-01-08T19:30:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/reel.mp4",
+      "metadata": {
+       "thumbnailOffset": 4000
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Gardens that glow at night, then 2 nights at sea 🚢 Singapore from Delhi\n\nSingapore & Genting Dream Cruise 5N/6D: ₹1,09,760 per person (twin share, GST & return travel from Delhi incl., +5% TCS). Saturdays from 23 Jan.\n\nDM \"CRUISE\" to book, or tap the link in bio.\nGo with a good feeling. 🧡\n\n#Singapore #GentingDream #CruiseHoliday #FamilyTravel #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Gardens that glow at night, then 2 nights at sea 🚢 Singapore from Delhi\n\nSingapore & Genting Dream Cruise 5N/6D: ₹1,09,760 per person (twin share, GST & return travel from Delhi incl., +5% TCS). Saturdays from 23 Jan.\n\nMessage us \"CRUISE\" or visit farevibe.com/en/packages/singapore-genting-cruise-5n/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "kind": "faq",
+   "dueAt": "2027-01-08T21:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/faq/01.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise FAQ slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/faq/02.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise FAQ slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/faq/03.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise FAQ slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/faq/04.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise FAQ slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/faq/05.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise FAQ slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-08/faq/06.jpg",
+      "metadata": {
+       "altText": "Singapore & Genting Dream Cruise FAQ slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Singapore & Genting Dream Cruise: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\n\n\n#Singapore #GentingDream #CruiseHoliday #FamilyTravel #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Singapore & Genting Dream Cruise: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\nMessage us \"CRUISE\" or visit farevibe.com/en/packages/singapore-genting-cruise-5n/\n\n#TravelFAQ #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  }
+ ]
+}
