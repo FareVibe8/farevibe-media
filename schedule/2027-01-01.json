@@ -1,0 +1,295 @@
+{
+ "date": "2027-01-01",
+ "name": "First trip of 2027",
+ "posts": [
+  {
+   "kind": "story",
+   "dueAt": "2027-01-01T10:00:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/story.mp4"
+     }
+    }
+   ],
+   "instagram": {
+    "text": "First trip of 2027 · flights incl. · from ₹47,040",
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false,
+      "link": "https://farevibe.com/en/fixed-departures/"
+     }
+    }
+   },
+   "facebook": {
+    "text": "First trip of 2027 · flights incl. · from ₹47,040",
+    "metadata": {
+     "facebook": {
+      "type": "story"
+     }
+    }
+   }
+  },
+  {
+   "kind": "info",
+   "dueAt": "2027-01-01T13:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/info/01.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/info/02.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/info/03.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/info/04.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/info/05.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/info/06.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Your first trip of 2027, flights included ✈️ Swipe 👉\n\n🏝️ Phuket & Krabi from Mumbai · ₹47,040\n🌴 Krabi & Phuket from Delhi · ₹67,200\n🏡 Bali Pool Villa from Delhi · ₹77,280\n🚢 Singapore + cruise from Delhi · ₹1,09,760\n\n₹47,040 per person (from, twin share, GST & return travel incl., +5% TCS). Weekly and Saturday departures.\n\nDM \"2027\" to book 🧡\n\n#HappyNewYear2027 #NewYearTravel #Phuket #Bali #Singapore #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Your first trip of 2027, flights included ✈️ Swipe 👉\n\n🏝️ Phuket & Krabi from Mumbai · ₹47,040\n🌴 Krabi & Phuket from Delhi · ₹67,200\n🏡 Bali Pool Villa from Delhi · ₹77,280\n🚢 Singapore + cruise from Delhi · ₹1,09,760\n\n₹47,040 per person (from, twin share, GST & return travel incl., +5% TCS). Weekly and Saturday departures.\n\nMessage us \"2027\" or visit farevibe.com/en/fixed-departures/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "guide",
+   "dueAt": "2027-01-01T16:30:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/guide/01.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 guide slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/guide/02.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 guide slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/guide/03.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 guide slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/guide/04.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 guide slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/guide/05.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 guide slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/guide/06.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 guide slide 6"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/guide/07.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 guide slide 7"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/guide/08.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 guide slide 8"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "New year, new trips: save these 6 tips 📌\n\n✅ Check the date\n✅ Plan around weekends\n✅ Why bundles help\n✅ Easy first\n✅ Forex card + UPI\n✅ You get it back\n\nPlanning yours? DM \"2027\".\n\n#HappyNewYear2027 #NewYearTravel #Phuket #Bali #Singapore #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "New year, new trips: save these 6 tips 📌\n\n✅ Check the date\n✅ Plan around weekends\n✅ Why bundles help\n✅ Easy first\n✅ Forex card + UPI\n✅ You get it back\n\nMessage us \"2027\" or visit farevibe.com/en/fixed-departures/\n\n#TravelTips #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "reel",
+   "dueAt": "2027-01-01T19:30:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/reel.mp4",
+      "metadata": {
+       "thumbnailOffset": 4000
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "New year, first passport stamp 🎉 4 trips with flights included\n\nFirst trip of 2027 per trip: ₹47,040 per person (from, twin share, GST & return travel incl., +5% TCS). Weekly and Saturday departures.\n\nDM \"2027\" to book, or tap the link in bio.\nGo with a good feeling. 🧡\n\n#HappyNewYear2027 #NewYearTravel #Phuket #Bali #Singapore #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "New year, first passport stamp 🎉 4 trips with flights included\n\nFirst trip of 2027 per trip: ₹47,040 per person (from, twin share, GST & return travel incl., +5% TCS). Weekly and Saturday departures.\n\nMessage us \"2027\" or visit farevibe.com/en/fixed-departures/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "kind": "faq",
+   "dueAt": "2027-01-01T21:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/faq/01.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 FAQ slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/faq/02.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 FAQ slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/faq/03.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 FAQ slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/faq/04.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 FAQ slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/faq/05.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 FAQ slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-01/faq/06.jpg",
+      "metadata": {
+       "altText": "First trip of 2027 FAQ slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "First trip of 2027: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\n\n\n#HappyNewYear2027 #NewYearTravel #Phuket #Bali #Singapore #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "First trip of 2027: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\nMessage us \"2027\" or visit farevibe.com/en/fixed-departures/\n\n#TravelFAQ #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  }
+ ]
+}
