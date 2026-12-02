@@ -1,0 +1,295 @@
+{
+ "date": "2027-01-10",
+ "name": "Kerala Classic",
+ "posts": [
+  {
+   "kind": "story",
+   "dueAt": "2027-01-10T10:00:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/story.mp4"
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Kerala · 6 nights · from ₹41,700",
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false,
+      "link": "https://farevibe.com/en/packages/kerala-classic/"
+     }
+    }
+   },
+   "facebook": {
+    "text": "Kerala · 6 nights · from ₹41,700",
+    "metadata": {
+     "facebook": {
+      "type": "story"
+     }
+    }
+   }
+  },
+  {
+   "kind": "info",
+   "dueAt": "2027-01-10T13:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/info/01.jpg",
+      "metadata": {
+       "altText": "Kerala Classic slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/info/02.jpg",
+      "metadata": {
+       "altText": "Kerala Classic slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/info/03.jpg",
+      "metadata": {
+       "altText": "Kerala Classic slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/info/04.jpg",
+      "metadata": {
+       "altText": "Kerala Classic slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/info/05.jpg",
+      "metadata": {
+       "altText": "Kerala Classic slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/info/06.jpg",
+      "metadata": {
+       "altText": "Kerala Classic slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Kerala in 7 days: tea hills, backwaters and the sea 🌴 Swipe 👉\n\n🍃 Munnar tea hills\n🛶 Alleppey backwater cruise\n🏖️ 2 nights in Kovalam\n🚐 Private vehicle throughout\n\n₹41,700 per person (from, twin share, GST incl., flights quoted separately). Any dates on request.\n\nDM \"KERALA\" to book 🧡\n\n#Kerala #Munnar #Alleppey #Backwaters #GodsOwnCountry #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Kerala in 7 days: tea hills, backwaters and the sea 🌴 Swipe 👉\n\n🍃 Munnar tea hills\n🛶 Alleppey backwater cruise\n🏖️ 2 nights in Kovalam\n🚐 Private vehicle throughout\n\n₹41,700 per person (from, twin share, GST incl., flights quoted separately). Any dates on request.\n\nMessage us \"KERALA\" or visit farevibe.com/en/packages/kerala-classic/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "guide",
+   "dueAt": "2027-01-10T16:30:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/guide/01.jpg",
+      "metadata": {
+       "altText": "Kerala Classic guide slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/guide/02.jpg",
+      "metadata": {
+       "altText": "Kerala Classic guide slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/guide/03.jpg",
+      "metadata": {
+       "altText": "Kerala Classic guide slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/guide/04.jpg",
+      "metadata": {
+       "altText": "Kerala Classic guide slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/guide/05.jpg",
+      "metadata": {
+       "altText": "Kerala Classic guide slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/guide/06.jpg",
+      "metadata": {
+       "altText": "Kerala Classic guide slide 6"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/guide/07.jpg",
+      "metadata": {
+       "altText": "Kerala Classic guide slide 7"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/guide/08.jpg",
+      "metadata": {
+       "altText": "Kerala Classic guide slide 8"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Going to Kerala? Save these 6 tips 📌\n\n✅ January is ideal\n✅ Dress code\n✅ Go slow\n✅ Eat on a leaf\n✅ Periyar tip\n✅ Add a massage\n\nPlanning yours? DM \"KERALA\".\n\n#Kerala #Munnar #Alleppey #Backwaters #GodsOwnCountry #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Going to Kerala? Save these 6 tips 📌\n\n✅ January is ideal\n✅ Dress code\n✅ Go slow\n✅ Eat on a leaf\n✅ Periyar tip\n✅ Add a massage\n\nMessage us \"KERALA\" or visit farevibe.com/en/packages/kerala-classic/\n\n#TravelTips #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "reel",
+   "dueAt": "2027-01-10T19:30:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/reel.mp4",
+      "metadata": {
+       "thumbnailOffset": 4000
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Tea hills, backwaters and the sea, in one week 🌴 Kerala\n\nKerala Classic 6N/7D: ₹41,700 per person (from, twin share, GST incl., flights quoted separately). Any dates on request.\n\nDM \"KERALA\" to book, or tap the link in bio.\nGo with a good feeling. 🧡\n\n#Kerala #Munnar #Alleppey #Backwaters #GodsOwnCountry #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Tea hills, backwaters and the sea, in one week 🌴 Kerala\n\nKerala Classic 6N/7D: ₹41,700 per person (from, twin share, GST incl., flights quoted separately). Any dates on request.\n\nMessage us \"KERALA\" or visit farevibe.com/en/packages/kerala-classic/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "kind": "faq",
+   "dueAt": "2027-01-10T21:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/faq/01.jpg",
+      "metadata": {
+       "altText": "Kerala Classic FAQ slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/faq/02.jpg",
+      "metadata": {
+       "altText": "Kerala Classic FAQ slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/faq/03.jpg",
+      "metadata": {
+       "altText": "Kerala Classic FAQ slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/faq/04.jpg",
+      "metadata": {
+       "altText": "Kerala Classic FAQ slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/faq/05.jpg",
+      "metadata": {
+       "altText": "Kerala Classic FAQ slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-10/faq/06.jpg",
+      "metadata": {
+       "altText": "Kerala Classic FAQ slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Kerala Classic: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\n\n\n#Kerala #Munnar #Alleppey #Backwaters #GodsOwnCountry #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Kerala Classic: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\nMessage us \"KERALA\" or visit farevibe.com/en/packages/kerala-classic/\n\n#TravelFAQ #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  }
+ ]
+}
