@@ -1,0 +1,295 @@
+{
+ "date": "2027-01-24",
+ "name": "New Zealand Discovery",
+ "posts": [
+  {
+   "kind": "story",
+   "dueAt": "2027-01-24T10:00:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/story.mp4"
+     }
+    }
+   ],
+   "instagram": {
+    "text": "New Zealand · 11 nights · next 31 Jan",
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false,
+      "link": "https://farevibe.com/en/packages/new-zealand-north-south-12d/"
+     }
+    }
+   },
+   "facebook": {
+    "text": "New Zealand · 11 nights · next 31 Jan",
+    "metadata": {
+     "facebook": {
+      "type": "story"
+     }
+    }
+   }
+  },
+  {
+   "kind": "info",
+   "dueAt": "2027-01-24T13:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/info/01.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/info/02.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/info/03.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/info/04.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/info/05.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/info/06.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "New Zealand in summer, north to south 🇳🇿 Swipe 👉\n\n🧙 Hobbiton Movie Set\n✨ Waitomo glowworm caves\n🏔️ Lake Tekapo & Mount Cook\n🚤 Milford Sound + Shotover Jet\n\n₹2,96,527 per person (twin share, GST incl., NZ visa incl., +5% TCS, flights not included). Next: 31 Jan & 20 Feb 2027.\n\nDM \"NZ\" to book 🧡\n\n#NewZealand #Hobbiton #MilfordSound #Queenstown #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "New Zealand in summer, north to south 🇳🇿 Swipe 👉\n\n🧙 Hobbiton Movie Set\n✨ Waitomo glowworm caves\n🏔️ Lake Tekapo & Mount Cook\n🚤 Milford Sound + Shotover Jet\n\n₹2,96,527 per person (twin share, GST incl., NZ visa incl., +5% TCS, flights not included). Next: 31 Jan & 20 Feb 2027.\n\nMessage us \"NZ\" or visit farevibe.com/en/packages/new-zealand-north-south-12d/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "guide",
+   "dueAt": "2027-01-24T16:30:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/guide/01.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery guide slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/guide/02.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery guide slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/guide/03.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery guide slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/guide/04.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery guide slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/guide/05.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery guide slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/guide/06.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery guide slide 6"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/guide/07.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery guide slide 7"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/guide/08.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery guide slide 8"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Going to New Zealand? Save these 6 tips 📌\n\n✅ Jan is summer\n✅ Declare food\n✅ Layers + rain jacket\n✅ Tap to pay\n✅ Type I adapter\n✅ Veg is easy\n\nPlanning yours? DM \"NZ\".\n\n#NewZealand #Hobbiton #MilfordSound #Queenstown #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Going to New Zealand? Save these 6 tips 📌\n\n✅ Jan is summer\n✅ Declare food\n✅ Layers + rain jacket\n✅ Tap to pay\n✅ Type I adapter\n✅ Veg is easy\n\nMessage us \"NZ\" or visit farevibe.com/en/packages/new-zealand-north-south-12d/\n\n#TravelTips #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "reel",
+   "dueAt": "2027-01-24T19:30:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/reel.mp4",
+      "metadata": {
+       "thumbnailOffset": 4000
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "While India wears sweaters, New Zealand is in full summer 🇳🇿\n\nNew Zealand Discovery 11N/12D: ₹2,96,527 per person (twin share, GST incl., NZ visa incl., +5% TCS, flights not included). Next: 31 Jan & 20 Feb 2027.\n\nDM \"NZ\" to book, or tap the link in bio.\nGo with a good feeling. 🧡\n\n#NewZealand #Hobbiton #MilfordSound #Queenstown #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "While India wears sweaters, New Zealand is in full summer 🇳🇿\n\nNew Zealand Discovery 11N/12D: ₹2,96,527 per person (twin share, GST incl., NZ visa incl., +5% TCS, flights not included). Next: 31 Jan & 20 Feb 2027.\n\nMessage us \"NZ\" or visit farevibe.com/en/packages/new-zealand-north-south-12d/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "kind": "faq",
+   "dueAt": "2027-01-24T21:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/faq/01.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery FAQ slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/faq/02.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery FAQ slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/faq/03.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery FAQ slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/faq/04.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery FAQ slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/faq/05.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery FAQ slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-24/faq/06.jpg",
+      "metadata": {
+       "altText": "New Zealand Discovery FAQ slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "New Zealand Discovery: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\n\n\n#NewZealand #Hobbiton #MilfordSound #Queenstown #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "New Zealand Discovery: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\nMessage us \"NZ\" or visit farevibe.com/en/packages/new-zealand-north-south-12d/\n\n#TravelFAQ #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  }
+ ]
+}
