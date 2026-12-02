@@ -1,0 +1,295 @@
+{
+ "date": "2027-01-07",
+ "name": "Seychelles Escape",
+ "posts": [
+  {
+   "kind": "story",
+   "dueAt": "2027-01-07T10:00:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/story.mp4"
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Seychelles · 4 nights · from ₹96,600",
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false,
+      "link": "https://farevibe.com/en/packages/seychelles-escape/"
+     }
+    }
+   },
+   "facebook": {
+    "text": "Seychelles · 4 nights · from ₹96,600",
+    "metadata": {
+     "facebook": {
+      "type": "story"
+     }
+    }
+   }
+  },
+  {
+   "kind": "info",
+   "dueAt": "2027-01-07T13:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/info/01.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/info/02.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/info/03.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/info/04.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/info/05.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/info/06.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "3 islands in 5 days: Seychelles 🏝️ Swipe 👉\n\n🏝️ Praslin, La Digue & Mahé\n⛴️ All ferries & transfers\n🚲 La Digue bicycle day\n🐠 Glass-bottom boat day\n\n₹96,600 per person (from, twin share, GST incl., flights not included, +5% TCS). Any dates on request.\n\nDM \"SEYCHELLES\" to book 🧡\n\n#Seychelles #LaDigue #Praslin #Honeymoon #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "3 islands in 5 days: Seychelles 🏝️ Swipe 👉\n\n🏝️ Praslin, La Digue & Mahé\n⛴️ All ferries & transfers\n🚲 La Digue bicycle day\n🐠 Glass-bottom boat day\n\n₹96,600 per person (from, twin share, GST incl., flights not included, +5% TCS). Any dates on request.\n\nMessage us \"SEYCHELLES\" or visit farevibe.com/en/packages/seychelles-escape/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "guide",
+   "dueAt": "2027-01-07T16:30:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/guide/01.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape guide slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/guide/02.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape guide slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/guide/03.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape guide slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/guide/04.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape guide slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/guide/05.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape guide slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/guide/06.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape guide slide 6"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/guide/07.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape guide slide 7"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/guide/08.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape guide slide 8"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Going to Seychelles? Save these 6 tips 📌\n\n✅ Visa-free + permit\n✅ Rupees + cards\n✅ Pack light\n✅ Strong all day\n✅ La Digue tip\n✅ January weather\n\nPlanning yours? DM \"SEYCHELLES\".\n\n#Seychelles #LaDigue #Praslin #Honeymoon #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Going to Seychelles? Save these 6 tips 📌\n\n✅ Visa-free + permit\n✅ Rupees + cards\n✅ Pack light\n✅ Strong all day\n✅ La Digue tip\n✅ January weather\n\nMessage us \"SEYCHELLES\" or visit farevibe.com/en/packages/seychelles-escape/\n\n#TravelTips #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "reel",
+   "dueAt": "2027-01-07T19:30:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/reel.mp4",
+      "metadata": {
+       "thumbnailOffset": 4000
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Granite boulders, clear water and 3 islands in 5 days 🏝️\n\nSeychelles Escape 4N/5D: ₹96,600 per person (from, twin share, GST incl., flights not included, +5% TCS). Any dates on request.\n\nDM \"SEYCHELLES\" to book, or tap the link in bio.\nGo with a good feeling. 🧡\n\n#Seychelles #LaDigue #Praslin #Honeymoon #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Granite boulders, clear water and 3 islands in 5 days 🏝️\n\nSeychelles Escape 4N/5D: ₹96,600 per person (from, twin share, GST incl., flights not included, +5% TCS). Any dates on request.\n\nMessage us \"SEYCHELLES\" or visit farevibe.com/en/packages/seychelles-escape/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "kind": "faq",
+   "dueAt": "2027-01-07T21:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/faq/01.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape FAQ slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/faq/02.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape FAQ slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/faq/03.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape FAQ slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/faq/04.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape FAQ slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/faq/05.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape FAQ slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-07/faq/06.jpg",
+      "metadata": {
+       "altText": "Seychelles Escape FAQ slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Seychelles Escape: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\n\n\n#Seychelles #LaDigue #Praslin #Honeymoon #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Seychelles Escape: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\nMessage us \"SEYCHELLES\" or visit farevibe.com/en/packages/seychelles-escape/\n\n#TravelFAQ #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  }
+ ]
+}
