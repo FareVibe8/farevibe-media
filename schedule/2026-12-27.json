@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-27",
+ "name": "Trips with flights included",
+ "posts": [
+  {
+   "kind": "story",
+   "dueAt": "2026-12-27T10:00:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/story.mp4"
+     }
+    }
+   ],
+   "instagram": {
+    "text": "4 trips · flights included · from ₹47,040",
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false,
+      "link": "https://farevibe.com/en/fixed-departures/"
+     }
+    }
+   },
+   "facebook": {
+    "text": "4 trips · flights included · from ₹47,040",
+    "metadata": {
+     "facebook": {
+      "type": "story"
+     }
+    }
+   }
+  },
+  {
+   "kind": "info",
+   "dueAt": "2026-12-27T13:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/info/01.jpg",
+      "metadata": {
+       "altText": "Trips with flights included slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/info/02.jpg",
+      "metadata": {
+       "altText": "Trips with flights included slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/info/03.jpg",
+      "metadata": {
+       "altText": "Trips with flights included slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/info/04.jpg",
+      "metadata": {
+       "altText": "Trips with flights included slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/info/05.jpg",
+      "metadata": {
+       "altText": "Trips with flights included slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/info/06.jpg",
+      "metadata": {
+       "altText": "Trips with flights included slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "4 trips with flights already included ✈️ Swipe 👉\n\n🇹🇭 Phuket & Krabi (from Mumbai) · 4N · ₹47,040\n🇹🇭 Krabi & Phuket (from Delhi) · 4N · ₹67,200\n🇮🇩 Bali Pool Villa (from Delhi) · 6N · ₹77,280\n🇲🇻 Maldives Beach Villa (from Delhi) · 4N · ₹1,02,878\n\n₹47,040 per person (from, twin share, GST incl., +5% TCS). Weekly / twice-weekly departures.\n\nDM \"FLY\" to book 🧡\n\n#FlightsIncluded #Phuket #Krabi #Bali #Maldives #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "4 trips with flights already included ✈️ Swipe 👉\n\n🇹🇭 Phuket & Krabi (from Mumbai) · 4N · ₹47,040\n🇹🇭 Krabi & Phuket (from Delhi) · 4N · ₹67,200\n🇮🇩 Bali Pool Villa (from Delhi) · 6N · ₹77,280\n🇲🇻 Maldives Beach Villa (from Delhi) · 4N · ₹1,02,878\n\n₹47,040 per person (from, twin share, GST incl., +5% TCS). Weekly / twice-weekly departures.\n\nMessage us \"FLY\" or visit farevibe.com/en/fixed-departures/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "guide",
+   "dueAt": "2026-12-27T16:30:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/guide/01.jpg",
+      "metadata": {
+       "altText": "Trips with flights included guide slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/guide/02.jpg",
+      "metadata": {
+       "altText": "Trips with flights included guide slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/guide/03.jpg",
+      "metadata": {
+       "altText": "Trips with flights included guide slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/guide/04.jpg",
+      "metadata": {
+       "altText": "Trips with flights included guide slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/guide/05.jpg",
+      "metadata": {
+       "altText": "Trips with flights included guide slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/guide/06.jpg",
+      "metadata": {
+       "altText": "Trips with flights included guide slide 6"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/guide/07.jpg",
+      "metadata": {
+       "altText": "Trips with flights included guide slide 7"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/guide/08.jpg",
+      "metadata": {
+       "altText": "Trips with flights included guide slide 8"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Comparing holiday prices? Save these 6 tips 📌\n\n✅ Compare the total\n✅ Check your bag allowance\n✅ Visa isn't in the price\n✅ 5% TCS comes back\n✅ Fixed dates = fixed price\n✅ Reserve for ₹10K\n\nPlanning yours? DM \"FLY\".\n\n#FlightsIncluded #Phuket #Krabi #Bali #Maldives #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Comparing holiday prices? Save these 6 tips 📌\n\n✅ Compare the total\n✅ Check your bag allowance\n✅ Visa isn't in the price\n✅ 5% TCS comes back\n✅ Fixed dates = fixed price\n✅ Reserve for ₹10K\n\nMessage us \"FLY\" or visit farevibe.com/en/fixed-departures/\n\n#TravelTips #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "reel",
+   "dueAt": "2026-12-27T19:30:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/reel.mp4",
+      "metadata": {
+       "thumbnailOffset": 4000
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Tired of adding flights on top? These 4 trips already include them ✈️\n\nTrips with flights included per trip: ₹47,040 per person (from, twin share, GST incl., +5% TCS). Weekly / twice-weekly departures.\n\nDM \"FLY\" to book, or tap the link in bio.\nGo with a good feeling. 🧡\n\n#FlightsIncluded #Phuket #Krabi #Bali #Maldives #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Tired of adding flights on top? These 4 trips already include them ✈️\n\nTrips with flights included per trip: ₹47,040 per person (from, twin share, GST incl., +5% TCS). Weekly / twice-weekly departures.\n\nMessage us \"FLY\" or visit farevibe.com/en/fixed-departures/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "kind": "faq",
+   "dueAt": "2026-12-27T21:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/faq/01.jpg",
+      "metadata": {
+       "altText": "Trips with flights included FAQ slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/faq/02.jpg",
+      "metadata": {
+       "altText": "Trips with flights included FAQ slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/faq/03.jpg",
+      "metadata": {
+       "altText": "Trips with flights included FAQ slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/faq/04.jpg",
+      "metadata": {
+       "altText": "Trips with flights included FAQ slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/faq/05.jpg",
+      "metadata": {
+       "altText": "Trips with flights included FAQ slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2026-12-27/faq/06.jpg",
+      "metadata": {
+       "altText": "Trips with flights included FAQ slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Trips with flights included: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\n\n\n#FlightsIncluded #Phuket #Krabi #Bali #Maldives #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Trips with flights included: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\nMessage us \"FLY\" or visit farevibe.com/en/fixed-departures/\n\n#TravelFAQ #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  }
+ ]
+}
