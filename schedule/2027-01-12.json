@@ -1,0 +1,295 @@
+{
+ "date": "2027-01-12",
+ "name": "Dubai Iconic Escape",
+ "posts": [
+  {
+   "kind": "story",
+   "dueAt": "2027-01-12T10:00:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/story.mp4"
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Dubai · 3 nights · ₹69,300",
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false,
+      "link": "https://farevibe.com/en/packages/dubai-iconic-escape/"
+     }
+    }
+   },
+   "facebook": {
+    "text": "Dubai · 3 nights · ₹69,300",
+    "metadata": {
+     "facebook": {
+      "type": "story"
+     }
+    }
+   }
+  },
+  {
+   "kind": "info",
+   "dueAt": "2027-01-12T13:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/info/01.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/info/02.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/info/03.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/info/04.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/info/05.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/info/06.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Dubai in 4 days: Burj, dhow and desert ✨ Swipe 👉\n\n🏙️ Burj Khalifa At the Top\n⛵ Dhow cruise\n🐪 Desert safari + live show\n🏨 3 nights at a 4★ hotel\n\n₹69,300 per person (twin share, GST incl., flights quoted separately, +5% TCS). Any dates on request.\n\nDM \"DUBAI\" to book 🧡\n\n#Dubai #BurjKhalifa #DesertSafari #DubaiTrip #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Dubai in 4 days: Burj, dhow and desert ✨ Swipe 👉\n\n🏙️ Burj Khalifa At the Top\n⛵ Dhow cruise\n🐪 Desert safari + live show\n🏨 3 nights at a 4★ hotel\n\n₹69,300 per person (twin share, GST incl., flights quoted separately, +5% TCS). Any dates on request.\n\nMessage us \"DUBAI\" or visit farevibe.com/en/packages/dubai-iconic-escape/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "guide",
+   "dueAt": "2027-01-12T16:30:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/guide/01.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape guide slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/guide/02.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape guide slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/guide/03.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape guide slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/guide/04.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape guide slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/guide/05.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape guide slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/guide/06.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape guide slide 6"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/guide/07.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape guide slide 7"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/guide/08.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape guide slide 8"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Going to Dubai? Save these 6 tips 📌\n\n✅ Apply in advance\n✅ January is perfect\n✅ Pick sunset\n✅ Tourism Dirham\n✅ Get a Nol card\n✅ Malls & mosques\n\nPlanning yours? DM \"DUBAI\".\n\n#Dubai #BurjKhalifa #DesertSafari #DubaiTrip #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Going to Dubai? Save these 6 tips 📌\n\n✅ Apply in advance\n✅ January is perfect\n✅ Pick sunset\n✅ Tourism Dirham\n✅ Get a Nol card\n✅ Malls & mosques\n\nMessage us \"DUBAI\" or visit farevibe.com/en/packages/dubai-iconic-escape/\n\n#TravelTips #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "reel",
+   "dueAt": "2027-01-12T19:30:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/reel.mp4",
+      "metadata": {
+       "thumbnailOffset": 4000
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Top of the world's tallest building, a dhow cruise and the desert ✨\n\nDubai Iconic Escape 3N/4D: ₹69,300 per person (twin share, GST incl., flights quoted separately, +5% TCS). Any dates on request.\n\nDM \"DUBAI\" to book, or tap the link in bio.\nGo with a good feeling. 🧡\n\n#Dubai #BurjKhalifa #DesertSafari #DubaiTrip #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Top of the world's tallest building, a dhow cruise and the desert ✨\n\nDubai Iconic Escape 3N/4D: ₹69,300 per person (twin share, GST incl., flights quoted separately, +5% TCS). Any dates on request.\n\nMessage us \"DUBAI\" or visit farevibe.com/en/packages/dubai-iconic-escape/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "kind": "faq",
+   "dueAt": "2027-01-12T21:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/faq/01.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape FAQ slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/faq/02.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape FAQ slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/faq/03.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape FAQ slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/faq/04.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape FAQ slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/faq/05.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape FAQ slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-12/faq/06.jpg",
+      "metadata": {
+       "altText": "Dubai Iconic Escape FAQ slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Dubai Iconic Escape: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\n\n\n#Dubai #BurjKhalifa #DesertSafari #DubaiTrip #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Dubai Iconic Escape: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\nMessage us \"DUBAI\" or visit farevibe.com/en/packages/dubai-iconic-escape/\n\n#TravelFAQ #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  }
+ ]
+}
