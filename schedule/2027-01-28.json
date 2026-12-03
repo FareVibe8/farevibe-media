@@ -1,0 +1,295 @@
+{
+ "date": "2027-01-28",
+ "name": "Honeymoon picks",
+ "posts": [
+  {
+   "kind": "story",
+   "dueAt": "2027-01-28T10:00:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/story.mp4"
+     }
+    }
+   ],
+   "instagram": {
+    "text": "4 honeymoons · from ₹38,500",
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false,
+      "link": "https://farevibe.com/en/travel-styles/honeymoon/"
+     }
+    }
+   },
+   "facebook": {
+    "text": "4 honeymoons · from ₹38,500",
+    "metadata": {
+     "facebook": {
+      "type": "story"
+     }
+    }
+   }
+  },
+  {
+   "kind": "info",
+   "dueAt": "2027-01-28T13:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/info/01.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/info/02.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/info/03.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/info/04.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/info/05.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/info/06.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Valentine's is 17 days away: 4 honeymoons, 4 moods 💍 Swipe 👉\n\n❄️ Kashmir · ₹38,500\n🏖️ Goa (Taj) · ₹62,800\n🏝️ Seychelles · ₹96,600\n🌊 Maldives · ~₹1,02,878\n\n₹38,500 per person (from, twin share, GST incl.). Any dates on request.\n\nDM \"HONEYMOON\" to book 🧡\n\n#Honeymoon #ValentinesDay #Maldives #Seychelles #Kashmir #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Valentine's is 17 days away: 4 honeymoons, 4 moods 💍 Swipe 👉\n\n❄️ Kashmir · ₹38,500\n🏖️ Goa (Taj) · ₹62,800\n🏝️ Seychelles · ₹96,600\n🌊 Maldives · ~₹1,02,878\n\n₹38,500 per person (from, twin share, GST incl.). Any dates on request.\n\nMessage us \"HONEYMOON\" or visit farevibe.com/en/travel-styles/honeymoon/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "guide",
+   "dueAt": "2027-01-28T16:30:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/guide/01.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks guide slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/guide/02.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks guide slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/guide/03.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks guide slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/guide/04.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks guide slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/guide/05.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks guide slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/guide/06.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks guide slide 6"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/guide/07.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks guide slide 7"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/guide/08.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks guide slide 8"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Planning your honeymoon? Save these 6 tips 📌\n\n✅ Passport first\n✅ Say honeymoon\n✅ Fewer, longer stays\n✅ Book now\n✅ Plan the extras\n✅ Get covered\n\nPlanning yours? DM \"HONEYMOON\".\n\n#Honeymoon #ValentinesDay #Maldives #Seychelles #Kashmir #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Planning your honeymoon? Save these 6 tips 📌\n\n✅ Passport first\n✅ Say honeymoon\n✅ Fewer, longer stays\n✅ Book now\n✅ Plan the extras\n✅ Get covered\n\nMessage us \"HONEYMOON\" or visit farevibe.com/en/travel-styles/honeymoon/\n\n#TravelTips #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "reel",
+   "dueAt": "2027-01-28T19:30:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/reel.mp4",
+      "metadata": {
+       "thumbnailOffset": 4000
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Valentine's Day is in 17 days 💍 4 honeymoons, 4 moods\n\nHoneymoon picks per trip: ₹38,500 per person (from, twin share, GST incl.). Any dates on request.\n\nDM \"HONEYMOON\" to book, or tap the link in bio.\nGo with a good feeling. 🧡\n\n#Honeymoon #ValentinesDay #Maldives #Seychelles #Kashmir #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Valentine's Day is in 17 days 💍 4 honeymoons, 4 moods\n\nHoneymoon picks per trip: ₹38,500 per person (from, twin share, GST incl.). Any dates on request.\n\nMessage us \"HONEYMOON\" or visit farevibe.com/en/travel-styles/honeymoon/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "kind": "faq",
+   "dueAt": "2027-01-28T21:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/faq/01.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks FAQ slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/faq/02.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks FAQ slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/faq/03.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks FAQ slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/faq/04.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks FAQ slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/faq/05.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks FAQ slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-28/faq/06.jpg",
+      "metadata": {
+       "altText": "Honeymoon picks FAQ slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Honeymoon picks: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\n\n\n#Honeymoon #ValentinesDay #Maldives #Seychelles #Kashmir #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Honeymoon picks: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\nMessage us \"HONEYMOON\" or visit farevibe.com/en/travel-styles/honeymoon/\n\n#TravelFAQ #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  }
+ ]
+}
