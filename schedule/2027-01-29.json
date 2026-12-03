@@ -1,0 +1,295 @@
+{
+ "date": "2027-01-29",
+ "name": "Family trips",
+ "posts": [
+  {
+   "kind": "story",
+   "dueAt": "2027-01-29T10:00:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/story.mp4"
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Family trips · from ₹41,700",
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false,
+      "link": "https://farevibe.com/en/travel-styles/family/"
+     }
+    }
+   },
+   "facebook": {
+    "text": "Family trips · from ₹41,700",
+    "metadata": {
+     "facebook": {
+      "type": "story"
+     }
+    }
+   }
+  },
+  {
+   "kind": "info",
+   "dueAt": "2027-01-29T13:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/info/01.jpg",
+      "metadata": {
+       "altText": "Family trips slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/info/02.jpg",
+      "metadata": {
+       "altText": "Family trips slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/info/03.jpg",
+      "metadata": {
+       "altText": "Family trips slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/info/04.jpg",
+      "metadata": {
+       "altText": "Family trips slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/info/05.jpg",
+      "metadata": {
+       "altText": "Family trips slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/info/06.jpg",
+      "metadata": {
+       "altText": "Family trips slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "4 family trips to plan before summer 👨‍👩‍👧 Swipe 👉\n\n🛶 Kerala · ₹41,700\n🐪 Dubai · ₹69,300\n🚢 Singapore + cruise · ₹1,09,760\n🏖️ Singapore & Sentosa · ~₹1,29,965\n\n₹41,700 per person (from, twin share, GST incl.). Flexible and Saturday dates.\n\nDM \"FAMILY\" to book 🧡\n\n#FamilyTravel #TravelWithKids #SummerHolidays #Singapore #Dubai #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "4 family trips to plan before summer 👨‍👩‍👧 Swipe 👉\n\n🛶 Kerala · ₹41,700\n🐪 Dubai · ₹69,300\n🚢 Singapore + cruise · ₹1,09,760\n🏖️ Singapore & Sentosa · ~₹1,29,965\n\n₹41,700 per person (from, twin share, GST incl.). Flexible and Saturday dates.\n\nMessage us \"FAMILY\" or visit farevibe.com/en/travel-styles/family/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "guide",
+   "dueAt": "2027-01-29T16:30:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/guide/01.jpg",
+      "metadata": {
+       "altText": "Family trips guide slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/guide/02.jpg",
+      "metadata": {
+       "altText": "Family trips guide slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/guide/03.jpg",
+      "metadata": {
+       "altText": "Family trips guide slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/guide/04.jpg",
+      "metadata": {
+       "altText": "Family trips guide slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/guide/05.jpg",
+      "metadata": {
+       "altText": "Family trips guide slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/guide/06.jpg",
+      "metadata": {
+       "altText": "Family trips guide slide 6"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/guide/07.jpg",
+      "metadata": {
+       "altText": "Family trips guide slide 7"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/guide/08.jpg",
+      "metadata": {
+       "altText": "Family trips guide slide 8"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Travelling with kids? Save these 6 tips 📌\n\n✅ Kids need their own\n✅ Book together\n✅ One big thing a day\n✅ Always pack them\n✅ Ask for connecting\n✅ Cover everyone\n\nPlanning yours? DM \"FAMILY\".\n\n#FamilyTravel #TravelWithKids #SummerHolidays #Singapore #Dubai #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Travelling with kids? Save these 6 tips 📌\n\n✅ Kids need their own\n✅ Book together\n✅ One big thing a day\n✅ Always pack them\n✅ Ask for connecting\n✅ Cover everyone\n\nMessage us \"FAMILY\" or visit farevibe.com/en/travel-styles/family/\n\n#TravelTips #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "kind": "reel",
+   "dueAt": "2027-01-29T19:30:00+05:30",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/reel.mp4",
+      "metadata": {
+       "thumbnailOffset": 4000
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Summer holidays are closer than you think 👨‍👩‍👧 4 family trips\n\nFamily trips per trip: ₹41,700 per person (from, twin share, GST incl.). Flexible and Saturday dates.\n\nDM \"FAMILY\" to book, or tap the link in bio.\nGo with a good feeling. 🧡\n\n#FamilyTravel #TravelWithKids #SummerHolidays #Singapore #Dubai #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Summer holidays are closer than you think 👨‍👩‍👧 4 family trips\n\nFamily trips per trip: ₹41,700 per person (from, twin share, GST incl.). Flexible and Saturday dates.\n\nMessage us \"FAMILY\" or visit farevibe.com/en/travel-styles/family/\n\n#FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "kind": "faq",
+   "dueAt": "2027-01-29T21:00:00+05:30",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/faq/01.jpg",
+      "metadata": {
+       "altText": "Family trips FAQ slide 1"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/faq/02.jpg",
+      "metadata": {
+       "altText": "Family trips FAQ slide 2"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/faq/03.jpg",
+      "metadata": {
+       "altText": "Family trips FAQ slide 3"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/faq/04.jpg",
+      "metadata": {
+       "altText": "Family trips FAQ slide 4"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/faq/05.jpg",
+      "metadata": {
+       "altText": "Family trips FAQ slide 5"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-29/faq/06.jpg",
+      "metadata": {
+       "altText": "Family trips FAQ slide 6"
+      }
+     }
+    }
+   ],
+   "instagram": {
+    "text": "Family trips: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\n\n\n#FamilyTravel #TravelWithKids #SummerHolidays #Singapore #Dubai #FareVibe",
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   },
+   "facebook": {
+    "text": "Family trips: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\nMessage us \"FAMILY\" or visit farevibe.com/en/travel-styles/family/\n\n#TravelFAQ #FareVibe",
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  }
+ ]
+}
