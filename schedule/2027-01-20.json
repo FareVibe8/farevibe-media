@@ -37,7 +37,7 @@
    "assets": [
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/info/01.jpg",
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/main/01.jpg",
       "metadata": {
        "altText": "Krabi & Phuket from Delhi slide 1"
       }
@@ -45,7 +45,7 @@
     },
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/info/02.jpg",
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/main/02.jpg",
       "metadata": {
        "altText": "Krabi & Phuket from Delhi slide 2"
       }
@@ -53,7 +53,7 @@
     },
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/info/03.jpg",
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/main/03.jpg",
       "metadata": {
        "altText": "Krabi & Phuket from Delhi slide 3"
       }
@@ -61,7 +61,7 @@
     },
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/info/04.jpg",
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/main/04.jpg",
       "metadata": {
        "altText": "Krabi & Phuket from Delhi slide 4"
       }
@@ -69,7 +69,7 @@
     },
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/info/05.jpg",
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/main/05.jpg",
       "metadata": {
        "altText": "Krabi & Phuket from Delhi slide 5"
       }
@@ -77,15 +77,47 @@
     },
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/info/06.jpg",
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/main/06.jpg",
       "metadata": {
        "altText": "Krabi & Phuket from Delhi slide 6"
       }
      }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/main/07.jpg",
+      "metadata": {
+       "altText": "Krabi & Phuket from Delhi slide 7"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/main/08.jpg",
+      "metadata": {
+       "altText": "Krabi & Phuket from Delhi slide 8"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/main/09.jpg",
+      "metadata": {
+       "altText": "Krabi & Phuket from Delhi slide 9"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/main/10.jpg",
+      "metadata": {
+       "altText": "Krabi & Phuket from Delhi slide 10"
+      }
+     }
     }
    ],
    "instagram": {
-    "text": "Swap Delhi's winter for 32° in Krabi, flights included ☀️ Swipe 👉\n\n✈️ Direct return travel from Delhi\n🚤 Krabi 4 Islands tour\n🏝️ Phi Phi & Maya Bay\n🛕 Phuket city tour\n\n₹67,200 per person (twin share, GST + return travel from Delhi incl., +5% TCS). Weekly from Delhi till March.\n\nDM \"DELHI\" to book 🧡\n\n#Krabi #Phuket #Delhi #Thailand #WinterEscape #FareVibe",
+    "text": "Swap Delhi's winter for 32° in Krabi, flights included ☀️ Swipe 👉\n\nInside: what's included, travel tips and FAQs 📌\n\n✈️ Direct return travel from Delhi\n🚤 Krabi 4 Islands tour\n🏝️ Phi Phi & Maya Bay\n🛕 Phuket city tour\n\n₹67,200 per person (twin share, GST + return travel from Delhi incl., +5% TCS). Weekly from Delhi till March.\n\nDM \"DELHI\" to book 🧡\n\n#Krabi #Phuket #Delhi #Thailand #WinterEscape #FareVibe",
     "metadata": {
      "instagram": {
       "type": "post",
@@ -94,94 +126,7 @@
     }
    },
    "facebook": {
-    "text": "Swap Delhi's winter for 32° in Krabi, flights included ☀️ Swipe 👉\n\n✈️ Direct return travel from Delhi\n🚤 Krabi 4 Islands tour\n🏝️ Phi Phi & Maya Bay\n🛕 Phuket city tour\n\n₹67,200 per person (twin share, GST + return travel from Delhi incl., +5% TCS). Weekly from Delhi till March.\n\nMessage us \"DELHI\" or visit farevibe.com/en/packages/krabi-phuket-4n-delhi-series/\n\n#FareVibe",
-    "metadata": {
-     "facebook": {
-      "type": "post"
-     }
-    }
-   }
-  },
-  {
-   "kind": "guide",
-   "dueAt": "2027-01-20T16:30:00+05:30",
-   "assets": [
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/guide/01.jpg",
-      "metadata": {
-       "altText": "Krabi & Phuket from Delhi guide slide 1"
-      }
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/guide/02.jpg",
-      "metadata": {
-       "altText": "Krabi & Phuket from Delhi guide slide 2"
-      }
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/guide/03.jpg",
-      "metadata": {
-       "altText": "Krabi & Phuket from Delhi guide slide 3"
-      }
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/guide/04.jpg",
-      "metadata": {
-       "altText": "Krabi & Phuket from Delhi guide slide 4"
-      }
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/guide/05.jpg",
-      "metadata": {
-       "altText": "Krabi & Phuket from Delhi guide slide 5"
-      }
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/guide/06.jpg",
-      "metadata": {
-       "altText": "Krabi & Phuket from Delhi guide slide 6"
-      }
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/guide/07.jpg",
-      "metadata": {
-       "altText": "Krabi & Phuket from Delhi guide slide 7"
-      }
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/guide/08.jpg",
-      "metadata": {
-       "altText": "Krabi & Phuket from Delhi guide slide 8"
-      }
-     }
-    }
-   ],
-   "instagram": {
-    "text": "Going to Krabi & Phuket? Save these 6 tips 📌\n\n✅ Fill the TDAC\n✅ Carry baht\n✅ No swimming\n✅ Cover up\n✅ Jan is dry\n✅ FantaSea + more\n\nPlanning yours? DM \"DELHI\".\n\n#Krabi #Phuket #Delhi #Thailand #WinterEscape #FareVibe",
-    "metadata": {
-     "instagram": {
-      "type": "post",
-      "shouldShareToFeed": true
-     }
-    }
-   },
-   "facebook": {
-    "text": "Going to Krabi & Phuket? Save these 6 tips 📌\n\n✅ Fill the TDAC\n✅ Carry baht\n✅ No swimming\n✅ Cover up\n✅ Jan is dry\n✅ FantaSea + more\n\nMessage us \"DELHI\" or visit farevibe.com/en/packages/krabi-phuket-4n-delhi-series/\n\n#TravelTips #FareVibe",
+    "text": "Swap Delhi's winter for 32° in Krabi, flights included ☀️ Swipe 👉\n\nInside: what's included, travel tips and FAQs 📌\n\n✈️ Direct return travel from Delhi\n🚤 Krabi 4 Islands tour\n🏝️ Phi Phi & Maya Bay\n🛕 Phuket city tour\n\n₹67,200 per person (twin share, GST + return travel from Delhi incl., +5% TCS). Weekly from Delhi till March.\n\nMessage us \"DELHI\" or visit farevibe.com/en/packages/krabi-phuket-4n-delhi-series/\n\n#FareVibe",
     "metadata": {
      "facebook": {
       "type": "post"
@@ -216,77 +161,6 @@
     "metadata": {
      "facebook": {
       "type": "reel"
-     }
-    }
-   }
-  },
-  {
-   "kind": "faq",
-   "dueAt": "2027-01-20T21:00:00+05:30",
-   "assets": [
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/faq/01.jpg",
-      "metadata": {
-       "altText": "Krabi & Phuket from Delhi FAQ slide 1"
-      }
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/faq/02.jpg",
-      "metadata": {
-       "altText": "Krabi & Phuket from Delhi FAQ slide 2"
-      }
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/faq/03.jpg",
-      "metadata": {
-       "altText": "Krabi & Phuket from Delhi FAQ slide 3"
-      }
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/faq/04.jpg",
-      "metadata": {
-       "altText": "Krabi & Phuket from Delhi FAQ slide 4"
-      }
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/faq/05.jpg",
-      "metadata": {
-       "altText": "Krabi & Phuket from Delhi FAQ slide 5"
-      }
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/FareVibe8/farevibe-media/main/2027-01-20/faq/06.jpg",
-      "metadata": {
-       "altText": "Krabi & Phuket from Delhi FAQ slide 6"
-      }
-     }
-    }
-   ],
-   "instagram": {
-    "text": "Krabi & Phuket from Delhi: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\n\n\n#Krabi #Phuket #Delhi #Thailand #WinterEscape #FareVibe",
-    "metadata": {
-     "instagram": {
-      "type": "post",
-      "shouldShareToFeed": true
-     }
-    }
-   },
-   "facebook": {
-    "text": "Krabi & Phuket from Delhi: your questions, answered 👇\n\nDates ✔ Inclusions ✔ Visa ✔ Price ✔ Booking ✔\n\nMore questions? Comment below and we'll reply to every one.\n\nMessage us \"DELHI\" or visit farevibe.com/en/packages/krabi-phuket-4n-delhi-series/\n\n#TravelFAQ #FareVibe",
-    "metadata": {
-     "facebook": {
-      "type": "post"
      }
     }
    }
